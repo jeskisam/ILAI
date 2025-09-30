@@ -1,0 +1,15 @@
+pygame
+speechrecognition
+pyttsx3
+numpy
+librosa
+soundfile
+requests
+beautifulsoup4
+scikit-learn
+joblib
+psutil
+pyaudio
+pyserial
+webrtcvad
+
